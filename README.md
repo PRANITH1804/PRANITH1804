@@ -1,19 +1,23 @@
 # Hi, I'm Pranith 👋
 
-Aspiring QA / Software Test Engineer from Chennai. I enjoy finding what breaks before users do.
+Java & Full Stack Developer (fresher) from Chennai. B.E. Computer Science and Engineering graduate (2026) with a 6-month web development internship. I like building complete applications, from the REST API and database to the user interface.
 
-## What I work with
-- **Testing:** Manual Testing, Test Case Design, Defect Reporting, Playwright, Postman, JIRA
-- **Languages:** Java, Python, JavaScript, SQL
-- **Tools:** Git, GitHub
+## Tech stack
+- **Languages:** Java, JavaScript, SQL, C++
+- **Frontend:** HTML5, CSS3, React.js
+- **Backend & APIs:** RESTful APIs, JWT authentication
+- **Databases:** SQL, Oracle Database
+- **Tools:** Git, GitHub, Postman, IntelliJ IDEA, VS Code
 
 ## Projects
-- **[E-commerce Test Automation Suite](link-to-repo)**: Playwright suite with 10 test cases, Page Object Model, and HTML reports
-- **[CardCraft](link-to-repo)**: full-stack digital business card app with REST APIs and JWT authentication
+- **[ShopEase – E-Commerce Web App](https://github.com/PRANITH1804/ecommerce-web-app)** ([live demo](https://pranith1804.github.io/ecommerce-web-app/)): vanilla JavaScript store with search, filters, cart and validated checkout
+- **Employee Management System** (Java REST API): CRUD endpoints, JWT authentication with role-based access, SQL database. 🚧 In progress
+- **CardCraft** (digital business card platform): REST APIs, JWT, QR code sharing, cloud storage. 🚧 In progress
 
 ## Certifications
-- Oracle Database SQL Certified Specialist
-- NPTEL Introduction to Internet of Things (Elite, IIT Kharagpur)
+- Oracle Database SQL Certified Specialist — Oracle University (Jul 2025)
+- Meta Front-End Developer Professional Certificate — Coursera
+- Introduction to Internet of Things — NPTEL, IIT Kharagpur (Elite, 73%)
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/pranith18)
