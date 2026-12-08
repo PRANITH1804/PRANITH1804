@@ -11,7 +11,7 @@ Java & Full Stack Developer (fresher) from Chennai. B.E. Computer Science and En
 
 ## Projects
 - **[ShopEase – E-Commerce Web App](https://github.com/PRANITH1804/ecommerce-web-app)** ([live demo](https://pranith1804.github.io/ecommerce-web-app/)): vanilla JavaScript store with search, filters, cart and validated checkout
-- **Employee Management System** (Java REST API): CRUD endpoints, JWT authentication with role-based access, SQL database. 🚧 In progress
+- **Employee Management System** (Java REST API): CRUD endpoints, JWT authentication with role-based access, SQL database. - [Employee Management System](https://github.com/PRANITH1804/employee-management-system): Spring Boot REST API with JWT authentication, role-based access (ADMIN/USER), validation and global error handling. Java, Spring Boot, JPA, H2.
 - **CardCraft** (digital business card platform): REST APIs, JWT, QR code sharing, cloud storage. 🚧 In progress
 
 ## Certifications
